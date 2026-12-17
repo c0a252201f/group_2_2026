@@ -1,7 +1,7 @@
 import cv2  # openCVライブラリのインポート
 
 # 画像の読み込み
-img = cv2.imread("./imgs/sample1.png")
+img = cv2.imread("./imgs/shot_test.png")
 
 # 画像の表示
 cv2.imshow("sample",img)
