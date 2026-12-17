@@ -1,0 +1,19 @@
+<root>
+    <BehaviorTree ID="bt_strike">
+        <Sequence name="main">
+            <!-- グリッパーを閉じる（完全に閉じたい場合は FullClose に変更可） -->
+            <Close name="close_gripper"/>
+
+            <!-- 構え姿勢 -->
+            <ArmAngle name="strike_ready" j1="[0]" j2="[51]" j3="[83]" j4="[1]" j5="[40]" j6="[162]"/>
+            <Sleep name="wait_before_strike" time="[1]"/>
+
+            <!-- 押し出し姿勢 -->
+            <ArmAngle name="strike_finish" j1="[0]" j2="[70]" j3="[37]" j4="[1]" j5="[40]" j6="[162]"/>
+            <Sleep name="wait_after_strike" time="[1]"/>
+
+            <!-- ホーム姿勢へ戻す -->
+            <ArmHome name="arm_home"/>
+        </Sequence>
+    </BehaviorTree>
+</root>
